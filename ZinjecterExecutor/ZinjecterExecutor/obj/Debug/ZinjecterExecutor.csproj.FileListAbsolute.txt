@@ -1,0 +1,27 @@
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe.config
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.pdb
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.AssemblyReference.cache
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.Form1.resources
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.Properties.Resources.resources
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.GenerateResource.cache
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.CoreCompileInputs.cache
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.exe
+D:\projects\Zinjecter\Privete\ZinjecterExecutor\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.pdb
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe.config
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.pdb
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.AssemblyReference.cache
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.Form1.resources
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.Properties.Resources.resources
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.GenerateResource.cache
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.CoreCompileInputs.cache
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.exe
+D:\projects\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.pdb
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.AssemblyReference.cache
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe.config
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.exe
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\bin\Debug\ZinjecterExecutor.pdb
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.csproj.CoreCompileInputs.cache
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.exe
+C:\Users\WassaziYT\Downloads\Zinjecter [Executor]\Zinjecter [Executor]\ZinjecterExecutor\ZinjecterExecutor\obj\Debug\ZinjecterExecutor.pdb
